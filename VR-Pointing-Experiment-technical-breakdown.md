@@ -1,5 +1,3 @@
-# VR Pointing Experiment
-
 Describing various technical details and experiences within the VR Pointing Experiment.
 
 * Meta Quest 3 (120hz mode) with Meta Quest Link cable
