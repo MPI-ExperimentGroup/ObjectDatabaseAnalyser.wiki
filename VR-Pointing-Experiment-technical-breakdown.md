@@ -22,10 +22,12 @@ Describing various technical details and experiences within the VR Pointing Expe
 - Eye Calibration (mount, phone, in-experiment)
 - eye gaze vector, hit position, object hit is saved each frame into csv file
 
-Share example csv file here...
+
 
 ## Latency measurements
 
 * BBTK Latency measurements
 * GoPro Latency measurements
 
+Example csv output file (16.3MB):
+[P13_2026-03-05_15-08-06.csv](https://github.com/user-attachments/files/26438798/P13_2026-03-05_15-08-06.csv)
