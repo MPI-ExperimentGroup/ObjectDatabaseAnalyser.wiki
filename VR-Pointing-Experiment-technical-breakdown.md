@@ -12,6 +12,7 @@ Describing various technical details and experiences within the VR Pointing Expe
 * Reallusion Character Creator 4 is used for the character
 * Pointing gestures are recorded in our Vicon Mocap Lab
 * 3D environment based on [Stylized Town asset](https://assetstore.unity.com/packages/3d/environments/urban/stylized-town-178797)
+* offset playing audio to compensate for audio and visual delays
 
 ## Pupil Labs Neon XR
 
