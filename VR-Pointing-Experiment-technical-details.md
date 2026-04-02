@@ -4,7 +4,7 @@ Describing various technical details and experiences within the VR Pointing Expe
 
 * Unity tools and features
 * Pupil Labs Neon XR (Unity plug-in)
-* Quest 3
+* Meta Quest 3 (120hz mode) with Meta Quest Link cable
 * BBTK Latency measurements
 * GoPro Latency measurements
 * Data collection (csv output file)
