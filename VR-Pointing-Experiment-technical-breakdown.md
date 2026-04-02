@@ -1,5 +1,7 @@
 Describing various technical details and experiences within the VR Pointing Experiment.
 
+![Pointing_selecteer_kandelaar](https://github.com/user-attachments/assets/c9c63e3f-8986-44d4-96bb-dcc37bab9f4a)
+
 * Meta Quest 3 (120hz mode) with Meta Quest Link cable
 
 ## Unity tools and features
@@ -13,6 +15,7 @@ Describing various technical details and experiences within the VR Pointing Expe
 * Pointing gestures are recorded in our Vicon Mocap Lab
 * 3D environment based on [Stylized Town asset](https://assetstore.unity.com/packages/3d/environments/urban/stylized-town-178797)
 * offset playing audio to compensate for audio and visual delays
+
 
 ## Pupil Labs Neon XR
 
